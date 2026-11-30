@@ -59,6 +59,7 @@ test('economy source page links to the IEA report and published YouTube video', 
   await expect(page.getByRole('link', { name: /Energy and AI/ })).toHaveAttribute('href', 'https://www.iea.org/reports/energy-and-ai');
   await expect(page.getByText('Video pubblicato')).toBeVisible();
   await expect(page.getByRole('link', { name: /Guarda il video su YouTube/ })).toHaveAttribute('href', 'https://youtu.be/S17M9beI_Kw');
+  await expect(page.getByText(/La pagina sarà completata con link YouTube/)).toHaveCount(0);
 });
 
 test('search finds content by source author', async ({ page }) => {
