@@ -54,6 +54,8 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+      - name: Attendi disponibilità dell'archivio Pages
+        run: sleep 20
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
