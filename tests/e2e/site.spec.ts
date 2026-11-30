@@ -53,12 +53,12 @@ test('GTA 6 source page displays sources and the linked published video', async 
   await expect(page.getByRole('heading', { name: /Correzioni/i })).toHaveCount(0);
 });
 
-test('economy source page links to the IEA report without a fake YouTube link', async ({ page }) => {
+test('economy source page links to the IEA report and published YouTube video', async ({ page }) => {
   await page.goto('/fonti/ai-brucia-miliardi/');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('L’AI brucia miliardi. Ma qualcuno si sta arricchendo.');
   await expect(page.getByRole('link', { name: /Energy and AI/ })).toHaveAttribute('href', 'https://www.iea.org/reports/energy-and-ai');
-  await expect(page.getByText('Video in preparazione')).toBeVisible();
-  await expect(page.getByRole('link', { name: /Guarda il video su YouTube/ })).toHaveCount(0);
+  await expect(page.getByText('Video pubblicato')).toBeVisible();
+  await expect(page.getByRole('link', { name: /Guarda il video su YouTube/ })).toHaveAttribute('href', 'https://youtu.be/S17M9beI_Kw');
 });
 
 test('search finds content by source author', async ({ page }) => {
