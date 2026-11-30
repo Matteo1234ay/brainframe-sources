@@ -2,7 +2,7 @@
   "title": "L’AI brucia miliardi. Ma qualcuno si sta arricchendo.",
   "slug": "ai-brucia-miliardi",
   "category": "economia",
-  "description": "Le fonti del video Brainframe su investimenti, data center e costi energetici dell’intelligenza artificiale. La pagina sarà completata con link YouTube e minutaggi verificati dopo la pubblicazione.",
+  "description": "Le fonti del video Brainframe su investimenti, data center e costi energetici dell’intelligenza artificiale.",
   "claims": [
     {
       "claim": "L'intelligenza artificiale richiede infrastrutture fisiche ed energia elettrica; lo sviluppo dei data center può incontrare limiti nelle reti, mentre l'AI potrebbe anche contribuire a ottimizzare il settore energetico.",
@@ -16,5 +16,6 @@
       ]
     }
   ],
-  "corrections": []
+  "corrections": [],
+  "youtube": "https://youtu.be/S17M9beI_Kw"
 }
